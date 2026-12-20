@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="system-overview">
+    <title>System Overview</title>
+    <shortdesc>
+        Functional description of the PromptPal application.
+    </shortdesc>
+
+    <conbody>
+        <p>
+            PromptPal is a learning application designed
+            to improve users' prompt engineering skills.
+        </p>
+
+        <section>
+            <title>Core functionality</title>
+            <ul>
+                <li>Prompt editing</li>
+                <li>Prompt analysis</li>
+                <li>Structured feedback</li>
+                <li>Learning guidance</li>
+            </ul>
+        </section>
+    </conbody>
+</concept>
