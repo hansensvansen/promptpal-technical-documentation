@@ -1,0 +1,20 @@
+name: DITA source checks
+
+on:
+  push:
+    paths:
+      - "dita/**"
+      - "quality/check_sources.py"
+      - ".github/workflows/documentation-check.yml"
+  pull_request:
+    paths:
+      - "dita/**"
+      - "quality/check_sources.py"
+      - ".github/workflows/documentation-check.yml"
+
+jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 quality/check_sources.py
