@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="analyze-prompt">
+    <title>Analyze a Prompt</title>
+    <shortdesc>Learn how to analyze and improve a prompt using PromptPal.</shortdesc>
+    <taskbody>
+        <prereq>Access to PromptPal and an internet connection.</prereq>
+        <steps>
+            <step>
+                <cmd>Open the PromptPal application.</cmd>
+            </step>
+            <step>
+                <cmd>Navigate to the prompt editor.</cmd>
+            </step>
+            <step>
+                <cmd>Enter your prompt.</cmd>
+            </step>
+            <step>
+                <cmd>Start the analysis.</cmd>
+            </step>
+            <step>
+                <cmd>Review the feedback.</cmd>
+            </step>
+            <step>
+                <cmd>Revise your prompt based on the feedback.</cmd>
+            </step>
+        </steps>
+        <result>The user receives structured feedback to improve the prompt.</result>
+    </taskbody>
+</task>
