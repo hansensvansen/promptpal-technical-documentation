@@ -1,25 +1,55 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
-<concept id="system-overview">
-    <title>System Overview</title>
-    <shortdesc>
-        Functional description of the PromptPal application.
-    </shortdesc>
-
-    <conbody>
-        <p>
-            PromptPal is a learning application designed
-            to improve users' prompt engineering skills.
-        </p>
-
-        <section>
-            <title>Core functionality</title>
-            <ul>
-                <li>Prompt editing</li>
-                <li>Prompt analysis</li>
-                <li>Structured feedback</li>
-                <li>Learning guidance</li>
-            </ul>
-        </section>
-    </conbody>
+<concept id="system-overview" xml:lang="en">
+  <title>System overview</title>
+  <shortdesc>PromptPal supports iterative learning through structured feedback on written prompts.</shortdesc>
+  <conbody>
+    <section>
+      <title>Problem and purpose</title>
+      <p>Learners can ask an AI tool a question without understanding how the structure of that question affects the usefulness of the response. PromptPal provides an environment for practicing prompt construction, receiving feedback and revising the input. The goal is learning, not guaranteeing AI response quality.</p>
+    </section>
+    <section>
+      <title>Logical functional architecture</title>
+      <p>The model below separates user interaction, evaluation and learning guidance. It describes observable responsibilities rather than a verified physical deployment architecture.</p>
+      <fig>
+        <title>Conceptual learning and feedback flow</title>
+        <image href="figures/feedback-flow.png" width="145mm">
+          <alt>Prompt input leads to evaluation and feedback, followed by revision and re-evaluation.</alt>
+        </image>
+      </fig>
+    </section>
+    <section>
+      <title>Functional responsibilities</title>
+      <simpletable>
+        <sthead>
+          <stentry>Component</stentry>
+          <stentry>Responsibility</stentry>
+        </sthead>
+        <strow>
+          <stentry>Prompt editor</stentry>
+          <stentry>Enter and revise text.</stentry>
+        </strow>
+        <strow>
+          <stentry>Rule-based feedback</stentry>
+          <stentry>Present structured assessment against prompt-writing criteria.</stentry>
+        </strow>
+        <strow>
+          <stentry>AI analysis</stentry>
+          <stentry>Provide separate AI-assisted analysis when available.</stentry>
+        </strow>
+        <strow>
+          <stentry>Learning guidance</stentry>
+          <stentry>Support understanding through explanations and examples.</stentry>
+        </strow>
+        <strow>
+          <stentry>Account-related views</stentry>
+          <stentry>History and progress were shown as account-dependent in earlier observations. Persistence has not been verified.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Scope</title>
+      <p>PromptPal is accessed through a browser. It evaluates a prompt as a learning artifact; it does not ensure the quality, truthfulness or safety of the output a separate AI system may generate. See <xref href="system-limitations.dita#limits">System limitations</xref>.</p>
+    </section>
+  </conbody>
 </concept>

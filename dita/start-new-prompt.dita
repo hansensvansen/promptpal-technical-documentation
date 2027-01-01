@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="reset" xml:lang="en">
+  <title>Start a new prompt</title>
+  <shortdesc>Begin a fresh analysis without unintentionally losing work.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>The prompt editor is open.</p>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Copy the existing prompt if you want to keep it.</cmd>
+        <info>
+          <p>Use a location appropriate for the sensitivity of the content.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the New prompt control.</cmd>
+      </step>
+      <step>
+        <cmd>Check that the editor is ready for a new prompt.</cmd>
+        <info>
+          <p>If the previous text remains, refresh only after keeping a copy.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Enter the next prompt and repeat the analysis workflow.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The editor is ready for a new learning task. This procedure does not assert that a prior prompt is saved to account history.</p>
+    </result>
+  </taskbody>
+</task>

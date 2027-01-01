@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="limits" xml:lang="en">
+  <title>System limitations and responsible use</title>
+  <shortdesc>Know what the application evaluates and what remains the responsibility of the user.</shortdesc>
+  <conbody>
+    <section>
+      <title>Assessment boundaries</title>
+      <p>PromptPal supports prompt-writing practice. It does not certify that an external AI response is correct, unbiased, safe or suitable for a high-stakes decision. A high score is not a substitute for checking the intended task.</p>
+    </section>
+    <section>
+      <title>Sensitive information</title>
+      <p id="privacy-warning">Use fictional or de-identified examples. Do not enter credentials, confidential information, personal student records or sensitive operational details.</p>
+      <p>Data handling, retention and processing guarantees are outside this guide unless separately verified from the current product configuration and applicable notices.</p>
+    </section>
+    <section>
+      <title>Observed versus unverified</title>
+      <simpletable>
+        <sthead>
+          <stentry>Aspect</stentry>
+          <stentry>Evidence status</stentry>
+        </sthead>
+        <strow>
+          <stentry>Guest editor, rule-based feedback and separate AI analysis</stentry>
+          <stentry>Observed during prior guest-mode review.</stentry>
+        </strow>
+        <strow>
+          <stentry>Score scale, six dimensions and six categories</stentry>
+          <stentry>Observed during prior guest-mode review.</stentry>
+        </strow>
+        <strow>
+          <stentry>New prompt and onboarding</stentry>
+          <stentry>Observed during prior guest-mode review.</stentry>
+        </strow>
+        <strow>
+          <stentry>History and progress</stentry>
+          <stentry>Account requirement observed; persistence not tested.</stentry>
+        </strow>
+        <strow>
+          <stentry>Authentication implementation, database, model provider and API configuration</stentry>
+          <stentry>Not verified from source code; excluded from architectural claims.</stentry>
+        </strow>
+        <strow>
+          <stentry>Admin controls, data retention and export behavior</stentry>
+          <stentry>Not independently verified; not documented as guaranteed functions.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Review before use</title>
+      <p>Confirm the live application behavior when the deployment or interface changes. Use professional judgment when applying feedback and verify any AI-generated information against appropriate sources.</p>
+    </section>
+  </conbody>
+</concept>

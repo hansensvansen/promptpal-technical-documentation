@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="glossary" xml:lang="en">
+  <title>Glossary</title>
+  <shortdesc>Use consistent terminology when reading or maintaining this publication.</shortdesc>
+  <refbody>
+    <section>
+      <title>Terms</title>
+      <simpletable>
+        <sthead>
+          <stentry>Term</stentry>
+          <stentry>Meaning in this guide</stentry>
+        </sthead>
+        <strow>
+          <stentry>Prompt</stentry>
+          <stentry>Text that communicates an objective or instructions to an AI system.</stentry>
+        </strow>
+        <strow>
+          <stentry>Dimension</stentry>
+          <stentry>A named aspect of prompt construction used in assessment.</stentry>
+        </strow>
+        <strow>
+          <stentry>Rule-based feedback</stentry>
+          <stentry>Structured assessment based on rules; exact implementation not asserted.</stentry>
+        </strow>
+        <strow>
+          <stentry>AI analysis</stentry>
+          <stentry>A separate AI-assisted analysis feature.</stentry>
+        </strow>
+        <strow>
+          <stentry>Iteration</stentry>
+          <stentry>Revising an input and evaluating it again.</stentry>
+        </strow>
+        <strow>
+          <stentry>DITA topic</stentry>
+          <stentry>A modular XML information unit, such as a concept, task or reference.</stentry>
+        </strow>
+        <strow>
+          <stentry>DITA map</stentry>
+          <stentry>A document that organizes topics into a publication.</stentry>
+        </strow>
+        <strow>
+          <stentry>Validation</stentry>
+          <stentry>Checking source structure and references against applicable rules.</stentry>
+        </strow>
+        <strow>
+          <stentry>Transformation</stentry>
+          <stentry>Generating an output format from source topics and a map.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+  </refbody>
+</reference>

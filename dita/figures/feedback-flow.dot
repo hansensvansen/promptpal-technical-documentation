@@ -1,0 +1,7 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=0.25,nodesep=0.3,ranksep=0.35,labelloc=t,fontname="DejaVu Sans",fontsize=15,label="Conceptual workflow | not a deployment diagram"];
+node [shape=box,style="rounded,filled",fillcolor="#EFF5F8",color="#2A5D72",fontname="DejaVu Sans",fontsize=13,margin="0.2,0.12"];
+edge [color="#496675",fontname="DejaVu Sans",fontsize=11,arrowsize=0.8];
+input [label="Learner enters prompt"]; rules [label="Rule-based feedback"]; ai [label="Separate AI analysis (when available)"]; review [label="Review and interpret feedback",fillcolor="#E7F2E9",color="#387253"]; revise [label="Revise prompt"];
+{rank=same; rules;ai;} input -> rules; input -> ai; rules -> review; ai -> review; review -> revise; revise -> input [label="Re-evaluate", constraint=false];
+}

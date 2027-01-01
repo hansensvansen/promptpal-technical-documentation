@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="example" xml:lang="en">
+  <title>Worked example: improving a worksheet prompt</title>
+  <shortdesc>Compare two fictional prompts to see how concrete revisions can improve instructions.</shortdesc>
+  <conbody>
+    <section>
+      <title>Starting prompt</title>
+      <codeblock>Make a worksheet about photosynthesis.</codeblock>
+      <p>The task is recognizable, but the audience, intended format and difficulty are left open.</p>
+    </section>
+    <section>
+      <title>Revised prompt</title>
+      <codeblock>Act as a science teacher. Create a worksheet for
+students aged 13 who are learning photosynthesis.
+Use plain language. Include five questions covering
+sunlight, water and carbon dioxide, followed by a
+separate answer key. Avoid advanced chemistry.</codeblock>
+    </section>
+    <section>
+      <title>Revision rationale</title>
+      <simpletable>
+        <sthead>
+          <stentry>Dimension</stentry>
+          <stentry>Change made</stentry>
+        </sthead>
+        <strow>
+          <stentry>Role</stentry>
+          <stentry>Added a science-teacher perspective.</stentry>
+        </strow>
+        <strow>
+          <stentry>Context</stentry>
+          <stentry>Specified age and learning topic.</stentry>
+        </strow>
+        <strow>
+          <stentry>Constraints</stentry>
+          <stentry>Requested plain language and excluded advanced chemistry.</stentry>
+        </strow>
+        <strow>
+          <stentry>Desired Output</stentry>
+          <stentry>Specified question count and answer key.</stentry>
+        </strow>
+        <strow>
+          <stentry>Specificity</stentry>
+          <stentry>Named subject concepts.</stentry>
+        </strow>
+        <strow>
+          <stentry>Clarity</stentry>
+          <stentry>Reorganized the request into clear instructions.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>What to verify</title>
+      <p>After submitting either prompt, compare the actual rule-based and AI-assisted feedback. No numerical score is predicted here: the examples illustrate the documentation method, not measured application results.</p>
+    </section>
+  </conbody>
+</concept>

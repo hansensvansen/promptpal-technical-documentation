@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="criteria" xml:lang="en">
+  <title>Evaluation criteria</title>
+  <shortdesc>Understand the six dimensions previously observed in PromptPal and interpret them in the context of a task.</shortdesc>
+  <refbody>
+    <section>
+      <title>Criteria reference</title>
+      <simpletable>
+        <sthead>
+          <stentry>Dimension</stentry>
+          <stentry>What to consider</stentry>
+          <stentry>Illustrative improvement</stentry>
+        </sthead>
+        <strow>
+          <stentry>Role</stentry>
+          <stentry>Whether an intended perspective is useful.</stentry>
+          <stentry>Act as a science teacher.</stentry>
+        </strow>
+        <strow>
+          <stentry>Context</stentry>
+          <stentry>Whether background and intended audience are described.</stentry>
+          <stentry>For students aged 13 who know basic plant biology.</stentry>
+        </strow>
+        <strow>
+          <stentry>Constraints</stentry>
+          <stentry>Whether relevant limits are stated.</stentry>
+          <stentry>Use simple wording and avoid advanced chemistry.</stentry>
+        </strow>
+        <strow>
+          <stentry>Desired Output</stentry>
+          <stentry>Whether the requested deliverable or format is described.</stentry>
+          <stentry>Five questions and a separate answer key.</stentry>
+        </strow>
+        <strow>
+          <stentry>Specificity</stentry>
+          <stentry>Whether the request states a concrete goal.</stentry>
+          <stentry>Cover sunlight, water and carbon dioxide.</stentry>
+        </strow>
+        <strow>
+          <stentry>Clarity</stentry>
+          <stentry>Whether the prompt is understandable and internally consistent.</stentry>
+          <stentry>Separate the instructions and requested output.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Categories</title>
+      <simpletable>
+        <sthead>
+          <stentry>Category</stentry>
+          <stentry>Example task</stentry>
+        </sthead>
+        <strow>
+          <stentry>Lesson plan</stentry>
+          <stentry>Outline a classroom lesson.</stentry>
+        </strow>
+        <strow>
+          <stentry>Test / Quiz</stentry>
+          <stentry>Create assessment questions.</stentry>
+        </strow>
+        <strow>
+          <stentry>Parent email</stentry>
+          <stentry>Draft a fictional communication.</stentry>
+        </strow>
+        <strow>
+          <stentry>Student feedback</stentry>
+          <stentry>Suggest constructive feedback for invented work.</stentry>
+        </strow>
+        <strow>
+          <stentry>Worksheet</stentry>
+          <stentry>Design learning exercises.</stentry>
+        </strow>
+        <strow>
+          <stentry>Other</stentry>
+          <stentry>Tasks outside the listed categories.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Interpreting scores</title>
+      <p>A 0–5 score scale was observed during earlier testing. Exact scoring weights, thresholds and backend logic have not been independently verified. The score is a learning signal, not a calibrated measure of AI answer accuracy. Compare changes to the prompt itself and review criterion-level feedback where available.</p>
+    </section>
+    <section>
+      <title>Useful review questions</title>
+      <ul>
+        <li>Does the revised prompt describe the intended objective?</li>
+        <li>Are the chosen constraints relevant and achievable?</li>
+        <li>Would an unfamiliar reader know what output is expected?</li>
+        <li>Is the wording clear without unnecessary complexity?</li>
+      </ul>
+    </section>
+  </refbody>
+</reference>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="about" xml:lang="en">
+  <title>About this manual</title>
+  <shortdesc>A practical guide to PromptPal, an AI-assisted prompt-writing learning application.</shortdesc>
+  <conbody>
+    <section>
+      <title>Purpose and audience</title>
+      <p>This publication supports educators, students and first-time users who want to improve the way they communicate with generative AI. It explains the visible workflow, assessment criteria, troubleshooting and application boundaries. No programming knowledge is required.</p>
+    </section>
+    <section>
+      <title>Document control</title>
+      <simpletable>
+        <sthead>
+          <stentry>Field</stentry>
+          <stentry>Value</stentry>
+        </sthead>
+        <strow>
+          <stentry>Document identifier</stentry>
+          <stentry>PP-UM-001</stentry>
+        </strow>
+        <strow>
+          <stentry>Revision</stentry>
+          <stentry>1.0 draft</stentry>
+        </strow>
+        <strow>
+          <stentry>Language</stentry>
+          <stentry>English</stentry>
+        </strow>
+        <strow>
+          <stentry>Scope</stentry>
+          <stentry>Web prototype; guest-mode observations from December 2026</stentry>
+        </strow>
+        <strow>
+          <stentry>Status</stentry>
+          <stentry>Review pending; confirm against the live application before release</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Reading guide</title>
+      <ul>
+        <li>New users: <xref href="system-overview.dita#system-overview">System overview</xref> and <xref href="analyze-prompt.dita#analyze">Analyze a prompt</xref>.</li>
+        <li>Educators: use the worked example and criteria as a basis for a discussion of prompt quality.</li>
+        <li>Maintainers: review the operational checks and documentation review procedure.</li>
+      </ul>
+    </section>
+    <section>
+      <title>Evidence boundaries</title>
+      <p>The visible editor, criteria and feedback are based on earlier guest-mode observations. Account-only capabilities and internal implementation details are not treated as verified. Examples are illustrative, not captured evaluation results.</p>
+    </section>
+  </conbody>
+</concept>

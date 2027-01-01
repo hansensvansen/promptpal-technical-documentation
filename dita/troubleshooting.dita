@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="troubleshooting" xml:lang="en">
+  <title>Troubleshooting</title>
+  <shortdesc>Use symptom-based checks before reporting a problem.</shortdesc>
+  <refbody>
+    <section>
+      <title>Symptom and action matrix</title>
+      <simpletable>
+        <sthead>
+          <stentry>Symptom</stentry>
+          <stentry>Possible cause</stentry>
+          <stentry>Recommended action</stentry>
+        </sthead>
+        <strow>
+          <stentry>Application does not open</stentry>
+          <stentry>Network issue or unavailable deployment.</stentry>
+          <stentry>Check connectivity and try opening the URL in another browser.</stentry>
+        </strow>
+        <strow>
+          <stentry>Feedback does not appear</stentry>
+          <stentry>Empty input, interrupted analysis or interface issue.</stentry>
+          <stentry>Keep a copy of the input, confirm it is non-empty and retry once.</stentry>
+        </strow>
+        <strow>
+          <stentry>AI analysis unavailable</stentry>
+          <stentry>External analysis service or session issue may be involved.</stentry>
+          <stentry>Use rule-based guidance if available; retry later. Do not assume a specific backend fault.</stentry>
+        </strow>
+        <strow>
+          <stentry>Score appears unchanged</stentry>
+          <stentry>A revision may not address a measured criterion.</stentry>
+          <stentry>Compare concrete text and criteria; document the result without chasing a score.</stentry>
+        </strow>
+        <strow>
+          <stentry>History or progress unavailable</stentry>
+          <stentry>Account may be required.</stentry>
+          <stentry>Check whether the session is signed in. Do not assume lost data has been recovered.</stentry>
+        </strow>
+        <strow>
+          <stentry>Editor reset unexpectedly</stentry>
+          <stentry>New prompt or session change may have replaced text.</stentry>
+          <stentry>Use the saved copy; document the steps leading to the reset.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Escalation information</title>
+      <ul>
+        <li>Record the date and time, browser version and whether the session was guest or signed in.</li>
+        <li>Describe a reproducible sequence, expected behavior and actual behavior.</li>
+        <li>Capture a sanitized screenshot if useful. Never include credentials, real student information or confidential prompts.</li>
+        <li>State whether the problem affects the rule-based evaluation, AI analysis or both.</li>
+      </ul>
+    </section>
+    <section>
+      <title>Support boundaries</title>
+      <p>The causes in this matrix are hypotheses, not confirmed implementation defects. Do not claim a root cause until reproduced and investigated.</p>
+    </section>
+  </refbody>
+</reference>
