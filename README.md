@@ -1,42 +1,41 @@
 # PromptPal | Technical Documentation Portfolio
 
-## Project overview
+A structured-authoring case study for an AI-assisted prompt-writing learning prototype. This portfolio demonstrates how a working product can be documented, reviewed, versioned and published.
 
-PromptPal is an AI-assisted learning application developed
-to help users improve their prompt engineering skills.
+**Application:** [PromptPal](https://prompt-pal-path.lovable.app/)  
+**Documentation status:** Revision 1.0 draft — publication and live behavior review pending.
 
-I developed the application as an independent project,
-including its functionality, user interface, instructional
-material and user evaluation.
+## Start here
 
-This repository demonstrates my approach to technical
-documentation, structured authoring, information design
-and documentation lifecycle management.
+- [DITA publication map](dita/manual.ditamap) — modular single-source publication.
+- [System overview](dita/system-overview.dita) — conceptual function model.
+- [Sample task](dita/analyze-prompt.dita) — procedure, prerequisites and expected result.
+- [Assessment reference](dita/evaluation-criteria.dita) — six observed criteria and categories.
+- [Troubleshooting](dita/troubleshooting.dita) — symptom/action matrix.
+- [Documentation review and test plan](quality/verification-plan.md).
+- [Publication instructions](publication/README.md).
+- [Revision history](CHANGELOG.md).
 
-## Documentation
+## Original Markdown documentation
 
-- [System Overview](docs/system-overview.md)
-- [User Guide](docs/user-guide.md)
+- [System overview](docs/system-overview.md)
+- [User guide](docs/user-guide.md)
 - [Troubleshooting](docs/troubleshooting.md)
 - [Maintenance](docs/maintenance.md)
 
-## Structured Authoring
+## Documentation engineering
 
-- [DITA Source Files](dita/)
-- [Publication Map](dita/manual.ditamap)
-- [Revision History](CHANGELOG.md)
+- DITA concept, task and reference topics organized in a publication map.
+- Cross-topic references and reusable content (conref).
+- Versioned sources and a reproducible conceptual workflow diagram.
+- Traceable claims, review criteria and explicit evidence boundaries.
+- PDF and HTML publication from the same XML source using Oxygen / DITA Open Toolkit.
+- Lightweight XML and link checks with a standard-library Python script.
 
-## Methodology
+The checks do not replace formal DITA validation or manual review. Draft review criteria are not completed test results.
 
-- User-oriented technical communication
-- Modular and reusable information
-- Consistent terminology
-- XML-based structured authoring
-- Git-based version control
-- Documentation review and validation
+## Author and review
 
-## Author
-
-Hanna Jingfors
-
-Technical documentation portfolio
+Product project: Hanna Jingfors.  
+Documentation revision: AI-assisted draft prepared for review and validation by the portfolio owner.  
+See the [verification plan](quality/verification-plan.md) before publishing or tagging a release.

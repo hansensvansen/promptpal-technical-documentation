@@ -1,0 +1,4 @@
+Checked 12 XML sources; 0 errors.
+This check is not DTD validation; run Oxygen validation before publication.
+
+Executed on the supplied draft package. Formal DITA validation, live application testing and PDF/HTML transformation remain pending.

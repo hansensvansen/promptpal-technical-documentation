@@ -1,30 +1,68 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
-<task id="analyze-prompt">
-    <title>Analyze a Prompt</title>
-    <shortdesc>Learn how to analyze and improve a prompt using PromptPal.</shortdesc>
-    <taskbody>
-        <prereq>Access to PromptPal and an internet connection.</prereq>
-        <steps>
-            <step>
-                <cmd>Open the PromptPal application.</cmd>
-            </step>
-            <step>
-                <cmd>Navigate to the prompt editor.</cmd>
-            </step>
-            <step>
-                <cmd>Enter your prompt.</cmd>
-            </step>
-            <step>
-                <cmd>Start the analysis.</cmd>
-            </step>
-            <step>
-                <cmd>Review the feedback.</cmd>
-            </step>
-            <step>
-                <cmd>Revise your prompt based on the feedback.</cmd>
-            </step>
-        </steps>
-        <result>The user receives structured feedback to improve the prompt.</result>
-    </taskbody>
+<task id="analyze" xml:lang="en">
+  <title>Analyze a prompt</title>
+  <shortdesc>Use the editor, structured feedback and revision cycle to improve a prompt.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>A web browser, internet connection and access to the application. Use a fictional or non-sensitive example.</p>
+    </prereq>
+    <context>
+      <p>Prompt analysis is iterative. Begin with a prompt you can evaluate yourself, then compare the feedback before and after revision.</p>
+      <p conref="system-limitations.dita#limits/privacy-warning"/>
+    </context>
+    <steps>
+      <step>
+        <cmd>Open PromptPal in your web browser.</cmd>
+        <info>
+          <p>Application: <xref href="https://prompt-pal-path.lovable.app/" format="html" scope="external">PromptPal</xref>. If the page cannot be reached, see <xref href="troubleshooting.dita#troubleshooting">Troubleshooting</xref>.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Locate the prompt editor.</cmd>
+      </step>
+      <step>
+        <cmd>Select the category that best matches the intended task, if a category control is shown.</cmd>
+        <info>
+          <p>For a classroom worksheet, choose Worksheet. Choose Other if no listed category fits.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Enter a prompt describing the task.</cmd>
+        <info>
+          <p>Example: Create a short worksheet about photosynthesis for a student aged 13.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Review the rule-based feedback and displayed assessment.</cmd>
+        <info>
+          <p>Identify the criteria that lack information; use <xref href="evaluation-criteria.dita#criteria">Evaluation criteria</xref> to interpret them.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Run or review the separate AI analysis if the feature is available.</cmd>
+        <info>
+          <p>Compare its suggestions with your own judgment. Do not copy changes that contradict your goal.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Revise the original prompt to address the chosen gaps.</cmd>
+        <info>
+          <p>Add relevant context, constraints and an explicit format. Avoid unrelated detail just to increase a score.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Evaluate the revised prompt again and compare the results.</cmd>
+        <info>
+          <p>Keep the improved version if it better expresses the intended task.</p>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>The learner has a revised prompt, structured feedback and an explanation of what was improved. The actual score and AI response may vary.</p>
+    </result>
+    <postreq>
+      <p>Copy the final prompt to an appropriate location before starting a new prompt. Do not rely on unverified automatic saving.</p>
+    </postreq>
+  </taskbody>
 </task>

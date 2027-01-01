@@ -1,7 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
-<map>
-    <title>PromptPal User Manual</title>
-    <topicref href="system-overview.dita"/>
-    <topicref href="analyze-prompt.dita"/>
+<map id="promptpal-manual" xml:lang="en">
+  <title>PromptPal | User and Technical Guide</title>
+  <topicref href="about-manual.dita"/>
+  <topicref href="system-overview.dita"/>
+  <topicref href="user-interface.dita"/>
+  <topicref href="analyze-prompt.dita"/>
+  <topicref href="evaluation-criteria.dita"/>
+  <topicref href="worked-example.dita"/>
+  <topicref href="start-new-prompt.dita"/>
+  <topicref href="troubleshooting.dita"/>
+  <topicref href="system-limitations.dita"/>
+  <topicref href="maintenance.dita"/>
+  <topicref href="glossary.dita"/>
 </map>

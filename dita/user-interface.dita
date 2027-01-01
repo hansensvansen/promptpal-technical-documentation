@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="interface" xml:lang="en">
+  <title>User interface reference</title>
+  <shortdesc>Identify the main areas of the application and what each area is intended to do.</shortdesc>
+  <refbody>
+    <section>
+      <title>Interface elements</title>
+      <simpletable>
+        <sthead>
+          <stentry>Element</stentry>
+          <stentry>Purpose</stentry>
+          <stentry>Usage note</stentry>
+        </sthead>
+        <strow>
+          <stentry>Prompt editor</stentry>
+          <stentry>Write or revise a prompt.</stentry>
+          <stentry>Keep a separate copy before replacing important text.</stentry>
+        </strow>
+        <strow>
+          <stentry>Rule-based feedback</stentry>
+          <stentry>Review structured evaluation.</stentry>
+          <stentry>Use the criteria to identify specific improvements.</stentry>
+        </strow>
+        <strow>
+          <stentry>AI analysis</stentry>
+          <stentry>Review AI-assisted comments.</stentry>
+          <stentry>Treat suggestions as guidance.</stentry>
+        </strow>
+        <strow>
+          <stentry>Category selection</stentry>
+          <stentry>Provide task context.</stentry>
+          <stentry>Choose the closest supported task type.</stentry>
+        </strow>
+        <strow>
+          <stentry>New prompt</stentry>
+          <stentry>Start a fresh prompt.</stentry>
+          <stentry>Copy any text you want to keep before resetting.</stentry>
+        </strow>
+        <strow>
+          <stentry>Onboarding</stentry>
+          <stentry>Introduce the interaction.</stentry>
+          <stentry>Availability may vary by session.</stentry>
+        </strow>
+        <strow>
+          <stentry>Language option</stentry>
+          <stentry>Use Swedish or English.</stentry>
+          <stentry>Interface language does not guarantee AI output language.</stentry>
+        </strow>
+        <strow>
+          <stentry>History and progress</stentry>
+          <stentry>Access account-dependent views.</stentry>
+          <stentry>Sign-in is required; storage behavior has not been verified.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section>
+      <title>Navigation</title>
+      <p>Use the editor and feedback areas to complete an analysis cycle. Exact visual layout and control labels should be checked against the current deployment before release.</p>
+    </section>
+    <section>
+      <title>Related information</title>
+      <p><xref href="analyze-prompt.dita#analyze">Analyze a prompt</xref>; <xref href="evaluation-criteria.dita#criteria">Evaluation criteria</xref>.</p>
+    </section>
+  </refbody>
+</reference>

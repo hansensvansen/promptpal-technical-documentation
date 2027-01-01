@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="maintenance" xml:lang="en">
+  <title>Maintain the documentation</title>
+  <shortdesc>Keep the guide aligned with the application and publish only after completing a review.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>Access to the source repository, current application and an XML/DITA editor such as Oxygen. Use non-sensitive test data.</p>
+    </prereq>
+    <context>
+      <p>This is a proposed documentation maintenance workflow, not a statement of an existing production operations process.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Record the change and identify affected topics.</cmd>
+        <info>
+          <p>Use the issue or change description to establish the scope and evidence needed.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Create a separate Git branch for the documentation change.</cmd>
+      </step>
+      <step>
+        <cmd>Check current application behavior against affected instructions.</cmd>
+        <info>
+          <p>For account-only functionality, use an authorized test account or mark the functionality as unverified.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Update the relevant concept, task or reference topic.</cmd>
+        <info>
+          <p>Use the appropriate information type; avoid mixing internal assumptions with user-facing guidance.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Update the map, links or illustrations as needed.</cmd>
+      </step>
+      <step>
+        <cmd>Validate the DITA map and referenced topics in Oxygen.</cmd>
+        <info>
+          <p>Resolve XML, DTD and reference errors. Review any warnings for impact.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Generate PDF and HTML output from the same DITA map.</cmd>
+      </step>
+      <step>
+        <cmd>Inspect the published output and review the diff.</cmd>
+        <info>
+          <p>Check heading hierarchy, content, diagrams, pagination, links and sensitive information.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Record the review results and merge only after approval.</cmd>
+        <info>
+          <p>Update revision history; tag a release only after its contents are verified.</p>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>The source, publication and review evidence are consistent with one another, or outstanding findings are explicitly recorded.</p>
+    </result>
+  </taskbody>
+</task>
