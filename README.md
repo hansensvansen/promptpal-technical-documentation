@@ -1,4 +1,5 @@
 # PromptPal | Technical Documentation Portfolio
+[![DITA source checks](https://github.com/hansensvansen/promptpal-technical-documentation/actions/workflows/documentation-check.yml/badge.svg)](https://github.com/hansensvansen/promptpal-technical-documentation/actions/workflows/documentation-check.yml)
 
 A structured-authoring case study for an AI-assisted prompt-writing learning prototype. This portfolio demonstrates how a working product can be documented, reviewed, versioned and published.
 
@@ -7,6 +8,7 @@ A structured-authoring case study for an AI-assisted prompt-writing learning pro
 
 ## Start here
 
+- [Published User and Technical Guide (PDF)](Publication/PromptPal%20_%20User%20and%20Technical%20Guide.pdf)
 - [DITA publication map](dita/manual.ditamap) — modular single-source publication.
 - [System overview](dita/system-overview.dita) — conceptual function model.
 - [Sample task](dita/analyze-prompt.dita) — procedure, prerequisites and expected result.
